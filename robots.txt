@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://origins.wecn.org/sitemap.xml
+Sitemap: https://origins.wecn.org/sitemap-en.xml
